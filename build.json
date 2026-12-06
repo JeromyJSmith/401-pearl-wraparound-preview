@@ -1,0 +1,6 @@
+{
+  "source": {"editor": "Pascal 1.1.6 (local, fresh-pascal)", "sceneId": "pearl401-wraparound-preview", "sceneName": "401 Pearl — v449 wraparound porch candidate", "version": 263, "graphHash": "6623df8f116e4f6ad3adbf933f9d4471b40366b7e161e99749e42906abe9b59e"},
+  "export": {"tool": "Pascal editor Settings > Export GLB", "visibleNodesOnly": true, "date": "2026-12-06", "file": "model/pearl401-wraparound-preview-v263.glb", "bytes": 45818236, "sha256": "46d9a7baeda15bf0a2446037b13c9394217eda228b619c41482c371b2a611910", "nodes": 2373, "meshes": 1508, "materials": 447, "images": 30},
+  "viewer": "three.js 0.187.0 (jsDelivr), GLTFLoader + OrbitControls",
+  "notes": "Export became possible after defect #30 (401-Pearl/DEFECT-LEDGER.md) was fixed: five custom marpa_401 assets now referenced as artifact://<sha256>."
+}
